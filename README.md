@@ -3,7 +3,7 @@
 
 # LED BLINK EXAMPLE WITHOUT READY-TO-USE LIBRARIES
 
-This project aims to understand fundamentals of embedded systems, so all the header and şnclude files were written manually according to the [technical manual of ESP32](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf).
+This project aims to understand fundamentals of embedded systems, so all the header and include files were written manually according to the [technical manual of ESP32](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf).
 
 
 ## Contents So Far
