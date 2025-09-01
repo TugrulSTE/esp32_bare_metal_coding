@@ -31,8 +31,11 @@ Below is short explanation of remaining files in the project folder.
 ```
 
 ⚫ File "esp32custom.h" includes all peripheral base addresses, IOMUX and GPIO Type Definitions.
+
 ⚫ File "gpio.h" includes configration of GPIO pins come from IOMUX_TypeDef structure, Logic-High / Logic-Low enum and function signatures.
+
 ⚫ File "gpio.c" is used to complete configration of spesific GPIO pin and set / reset it.
+
 
 ## Troubleshooting
 
